@@ -67,14 +67,14 @@ Style > Layer > Overview
 
 
 ### Accessibility
-`Alt text` describes ~~what~~ the image ~~shows~~ and is used for a variety of reasons. Include `alt text` so that on hover the browser tooltip displays the text. In cases when an image doesn't render, the `alt text` will show in lieu of the image. Additionally, `alt text` enables users who rely on assistive technology to know what the image represents. In the HTML, make sure the `alt text` is in brackets before the image URL:
+`Alt text` describes the image and is used for a variety of reasons. Include `alt text` so that on hover the browser tooltip displays the text. In cases when an image doesn't render, the `alt text` will show in lieu of the image. Additionally, `alt text` enables users who rely on assistive technology to know what the image represents. In the HTML, make sure the `alt text` is in brackets before the image URL:
 
 `![alt text goes here](image URL goes here)`
 
 
 ## Content
 
-The website is written in markdown, which makes it easy for anyone  to contribute content in a systematic way. If you are not familiar with markdown, check out Carbon's handy markdown styling [cheatsheet](https://github.ibm.com/c.).
+The website is written in markdown, which makes it easy for anyone to contribute content in a systematic way. If you are not familiar with markdown, check out Carbon's handy markdown styling [cheatsheet](https://github.com/carbon-design-system/design-system-website/wiki/Markdown-cheatsheet).
 
 Use sentence case except when referencing components. Components are proper nouns and therefore written in Title Case. Convey a friendly tone as you are writing content and avoid sounding too harsh or directive. 
 
@@ -110,7 +110,7 @@ Most images should be accompanied by a caption, which should be below the image.
 
 **Spec'ing guidelines** 
 
-All style image specs are set in [IBM Plex Mono](https://github.com/IBM/type/blob/master/LICENSE.md). Numerical measurements include both pixels and rems and follow the naming convention "#px/#rem" (please note the lack of spaces between the forward slash. We recommend using this [site](http://pxtoem.com/) for converting pixels to rems. The sizing (##px/##rem) only needs to be included on one spec measurement per image. Measurements are presented horizontally for readability and never flipped vertically to fit smaller spaces. Specs can be broken up into two lines if necessary.
+All style image specs are set in [IBM Plex Mono](https://github.com/IBM/type/blob/master/LICENSE.md). Numerical measurements include both pixels and rems and follow the naming convention `#px/#rem` (please note the lack of spaces between the forward slash. We recommend using this [site](http://pxtoem.com/) for converting pixels to rems. The sizing `##px/##rem` only needs to be included on one spec measurement per image. Measurements are presented horizontally for readability and never flipped vertically to fit smaller spaces. Specs can be broken up into two lines if necessary.
 
 Keep as many spec lines and measurements outside the component as possible for easy readability. 
 
