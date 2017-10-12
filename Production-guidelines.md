@@ -121,7 +121,7 @@ Keep as many spec lines and measurements outside the component as possible for e
 
 Spec lines should have flat ends. To add endings to an open path in Sketch, go to the borders section in the right-side panel, click the gear icon and select the flat end option for both the start and end arrow dropdown menus.
 
-![Adding flat ends to a line in Sketch](images/production-1.png)
+![Adding flat ends to a line in Sketch](https://media.github.ibm.com/user/525/files/de3259b6-af50-11e7-9a27-9a2499595a9c)
 
 
 **Spec'ing color usage**
