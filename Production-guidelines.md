@@ -121,25 +121,21 @@ Keep as many spec lines and measurements outside the component as possible for e
 
 ![spec-example-1](https://media.github.ibm.com/user/10073/files/9308b4aa-af58-11e7-89c0-fe39f5f004c1)
 
-Spec lines should have flat ends. To add endings to an open path in Sketch, go to the borders section in the right-side panel, click the gear icon and select the flat end option for both the start and end arrow dropdown menus.
+Spec lines should have flat ends. To add endings to an open path in Sketch, go to the borders section in the right-side panel, click the gear icon and select the flat end option for both the start and end arrow dropdown menus. All spec lines should have a 1px thickness.
 
 ![Adding flat ends to a line in Sketch](https://media.github.ibm.com/user/525/files/de3259b6-af50-11e7-9a27-9a2499595a9c)
 
 
 **Spec'ing color usage**
 
-| ITEM              | COLOR   | PURPOSE | 
-|-------------------|---------|---------|
-| Pink lines        | #ff00ff | Height and width measurements for a component as well as key elements within a component such as row height |
-| Green blocks  | #00ff80 @ 40% opacity | Internal edge padding/margin, and internal spacing between component elements |
-| Blue blocks   | #00ffff @ 40% opacity| External padding/margin, and can also be used internally if there are too many overlapping green blocks |
-
-
-| ITEM              | COLOR   | PX/REM   | 
-|-------------------|---------|----------|
-| Pink text         | #ff00ff | 10/0.625 |
-| Blue text & lines | #007d7d | 10/0.625 |
-| Green text & lines| #007d7d | 10/0.625 |
+| ITEM              | COLOR   | PURPOSE |  PX/REM | 
+|-------------------|---------|---------|---------|
+| Pink lines        | #ff00ff | Height and width measurements for a component as well as key elements within a component such as row height | - |
+| Pink text         | #ff00ff | - | 10/0.625 |
+| Green blocks  | #00ff80 @ 40% opacity | Internal edge padding/margin, and internal spacing between component elements |  - |
+| Green text & lines| #007d7d | - | 10/0.625 |
+| Blue blocks   | #00ffff @ 40% opacity| External padding/margin, and can also be used internally if there are too many overlapping green blocks |  - |
+| Blue text & lines | #007d7d |  - |10/0.625 |
 
 ![spec-example-2](https://media.github.ibm.com/user/10073/files/933b0720-af58-11e7-9daf-48bee5d5b681)
 
