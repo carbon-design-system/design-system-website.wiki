@@ -137,7 +137,9 @@ Spec lines should have flat ends. To add endings to an open path in Sketch, go t
 | Blue blocks   | #00ffff @ 40% opacity| External padding/margin, and can also be used internally if there are too many overlapping green blocks |  - |
 | Blue text & lines | #007d7d |  - |10/0.625 |
 
-![spec-example-2](https://media.github.ibm.com/user/10073/files/933b0720-af58-11e7-9daf-48bee5d5b681)
+![spec-example-2](https://media.github.ibm.com/user/10073/files/7fee4b3e-af60-11e7-96d3-e3f33a998faf)
+
+
 
 
 
