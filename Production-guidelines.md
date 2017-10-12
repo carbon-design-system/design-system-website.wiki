@@ -110,7 +110,7 @@ Most images should be accompanied by a caption, which should be below the image.
 
 **Spec'ing guidelines** 
 
-All style image specs are set in [IBM Plex Mono](https://github.com/IBM/type/blob/master/LICENSE.md). Numerical measurements include both pixels and rems and follow the naming convention `#px/#rem` (please note the lack of spaces between the forward slash. We recommend using this [site](http://pxtoem.com/) for converting pixels to rems. The sizing `##px/##rem` only needs to be included on one spec measurement per image. Measurements are presented horizontally for readability and never flipped vertically to fit smaller spaces. Specs can be broken up into two lines if necessary.
+All style image specs are set in [IBM Plex Mono](https://github.com/IBM/type/blob/master/LICENSE.md). Numerical measurements include both pixels and rems and follow the naming convention `#px/#rem` (please note the lack of spaces between the forward slash). We recommend using this [site](http://pxtoem.com/) for converting pixels to rems. The sizing `##px/##rem` only needs to be included on one spec measurement per image. Measurements are presented horizontally for readability and never flipped vertically to fit smaller spaces. Specs can be broken up into two lines if necessary.
 
 Keep as many spec lines and measurements outside the component as possible for easy readability. 
 
