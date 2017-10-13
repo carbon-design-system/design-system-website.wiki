@@ -67,7 +67,7 @@ Style > Layer > Overview
 
 
 ### Accessibility
-`Alt text` describes the image and is used for a variety of reasons. Include `alt text` so that on hover the browser tooltip displays the text. In cases when an image doesn't render, the `alt text` will show in lieu of the image. Additionally, `alt text` enables users who rely on assistive technology to know what the image represents. In the HTML, make sure the `alt text` is in brackets before the image URL:
+`Alt text` describes an image and is used for a variety of reasons. Include `alt text` so on hover the browser tooltip displays the text. In cases when an image doesn't render, the `alt text` will show in lieu of the image. Additionally, `alt text` enables users who rely on assistive technology to know what the image represents. In the HTML, make sure the `alt text` is in brackets before the image URL:
 
 `![alt text goes here](image URL goes here)`
 
