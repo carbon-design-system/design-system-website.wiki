@@ -101,11 +101,9 @@ If a component has multiple variations, include a comparison table to show the d
 **Protip**: Remember to use _quotation marks_ (“ ”) instead of _inch marks_ (" ") 
 
 #### Style
-Order applicable content by Color, Typography, Layer, then Structure. Structure may include States, Spacing, and any other component-specific variations. Add supporting images to this section, with at least one image showing how color is applied within the component and another showing structure and spacing measurements. These images are used in conjunction with the spec charts. 
+Order applicable content by Color, Typography, Layer, then Structure. Structure may include States, Spacing, and any other component-specific variations. Add supporting images to this section, with at least one image showing how color is applied within the component and another showing structure and spacing measurements. Images are accompanied by a descriptive caption below the image and used in conjunction with the spec charts. 
 
-When referencing color HEX values on the Carbon website, we use lowercase for all our HEX values (`#ffffff` instead of `#FFFFFF`).
-
-Images should be accompanied by a caption below the image. 
+**Protip**: Use lowercase when referencing HEX values (`#ffffff` instead of `#FFFFFF`).
 
 
 **Spec'ing guidelines** 
