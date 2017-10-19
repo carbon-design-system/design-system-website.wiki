@@ -42,7 +42,7 @@ Accessible text inside SVGs is possible but long strands of copy should be avoid
 ### Exporting
 For images to render properly, export them from Sketch or Illustrator by:
 
-* Make sure the image is pixel perfect with every element aligned to the pixel grid
+* Aligning all elements to the pixel grid
 * Using one of the three image sizes: 290px, 604px, 894px
 * Export at 2x for PNG
 * Background should be transparent
