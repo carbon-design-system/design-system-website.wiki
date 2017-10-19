@@ -25,21 +25,26 @@ The Carbon website supports and hosts both PNG and SVG image formats.
 
 #### PNG
 
-PNG is preferred for pixel-graphics and static images (to show components, for example). 
+PNG is preferred for raster-graphics, like static images and photographs (to show redlined components, for example). 
 
-PNG is used for graphs, diagrams, and anywhere you want to display flat colors and lines that won’t need to scale up. They are a lossless image format, which means when they are compressed, they don’t lose any data. They also allow for alpha transparency. When you need to overlay an image on a background, PNG files work well. 
+PNG is used for graphs, diagrams, and anywhere you want to display flat colors and lines that won’t need to scale up. They are a lossless image format, which means when they are compressed, they don’t lose any data. They also allow for alpha transparency. When you need to overlay an image on a different colored background, PNG files work well. 
+
+**Note:** Text inside of a png is not accessible and therefore a PNG should never contain important information that cannot be accessed elsewhere on the page.
 
 #### SVG
 SVG (Scalable Vector Graphic) is preferred for vector-graphics. 
-SVG file type when you have a flat, relatively simple asset you might need, such as logos, icons, shapes, line art & text.
+
+Use an SVG file format when you have a flat, relatively simple asset such as logos, icons, basic shapes, and line art.
+
+Accessible text inside SVGs is possible but long strands of copy should be avoid.
 
 
 ### Exporting
 For images to render properly, export them from Sketch or Illustrator by:
 
-* Aligning to the pixel grid
+* Make sure the image is pixel perfect with every element aligned to the pixel grid
 * Using one of the three image sizes: 290px, 604px, 894px
-* For Sketch only: Export at 2x for PNG
+* Export at 2x for PNG
 * Background should be transparent
 
 
@@ -76,7 +81,9 @@ Style > Layer > Overview
 
 The website is written in markdown, which makes it easy for anyone to contribute content in a systematic way. If you are not familiar with markdown, check out Carbon's handy markdown styling [cheatsheet](https://github.com/carbon-design-system/design-system-website/wiki/Markdown-cheatsheet).
 
-Use sentence case except when referencing components. Components are proper nouns and therefore written in Title Case. Convey a friendly tone as you are writing content and avoid sounding too harsh or directive. 
+- Use sentence case except when referencing components. 
+- Components are proper nouns and therefore written in Title Case. 
+- Convey a friendly tone as you are writing content and avoid sounding too harsh or directive. 
 
 _Example_: 
 
