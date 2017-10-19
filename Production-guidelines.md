@@ -18,7 +18,7 @@ We support three image sizes based on type:
 | 290    | Half width image, small components (Ex. Buttons), and cropped images  |
 | 604    | Full width image       |
 | 894    | Wide format images and larger components (Ex. Data Tables)      |
-
+ 
 
 ### File type
 The Carbon website supports and hosts both PNG and SVG image formats. 
