@@ -36,7 +36,7 @@ SVG (Scalable Vector Graphic) is preferred for vector-graphics.
 
 Use an SVG file format when you have a flat, relatively simple asset such as logos, icons, basic shapes, and line art.
 
-Accessible text inside SVGs is possible but long strands of copy should be avoid.
+Accessible text inside SVGs is possible but long strands of copy should be avoided.
 
 
 ### Exporting
