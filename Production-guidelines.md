@@ -11,6 +11,8 @@ For anyone interested in contributing to the Carbon Design System website, we fo
 # Creating content
 
 ## Images
+
+### Sizes
 We support three image sizes based on type:
 
 | SIZE (PX)  | TYPE | 
@@ -18,10 +20,13 @@ We support three image sizes based on type:
 | 290    | Half width image, small components (Ex. Buttons), and cropped images  |
 | 604    | Full width image       |
 | 894    | Wide format images and larger components (Ex. Data Tables)      |
- 
+
+The artwork in an image does not have to fill the full image size. White space is ok but the artwork should always be centered aligned on the image. If there is excessive or limited white space consider using a different size.
+
+**Pro-tip:** Two half width images (290px) can be arranged side by side to give the appearance of a full image. This allows images to stack a responsive breakpoints without having to generate two sets of images. 
 
 ### File type
-The Carbon website supports and hosts both PNG and SVG image formats. 
+The Carbon website supports and hosts `PNG`, `SVG` and `GIF` image formats. 
 
 #### PNG
 
@@ -34,20 +39,18 @@ PNG is used for graphs, diagrams, and anywhere you want to display flat colors a
 #### SVG
 SVG (Scalable Vector Graphic) is preferred for vector-graphics. 
 
-Use an SVG file format when you have a flat, relatively simple asset such as logos, icons, basic shapes, and line art.
+Use an SVG file format when you have a flat, relatively simple asset such as logos, icons, basic shapes, and line art. Accessible text inside SVGs is possible but long strands of copy should be avoided.
 
-Accessible text inside SVGs is possible but long strands of copy should be avoided.
-
-
-### Exporting
+#### GIF
+GIFs are the preferred animation image format used on Carbon to show motion and interactions examples.
+ 
+### Exporting PNG and SVG
 For images to render properly, export them from Sketch or Illustrator by:
 
 * Aligning all elements to the pixel grid
 * Using one of the three image sizes: 290px, 604px, 894px
 * Export at 2x for PNG
 * Background should be transparent
-
-
 
 ### Creating GIFs
 We recommend using the image sizes above and a tool called [GIF Brewery](http://gifbrewery.com/) for creating animated GIFs by recording from your desktop or open browser window. 
@@ -98,7 +101,7 @@ _Example_:
 Each component page is divided into three tabs, Code, Usage, and Style, and differs in content given the section:
 
 #### Code
-Define the component and include any documentation for SCSS and Javascript.
+Define the component and include any documentation for SCSS and Javascript. 
 
 #### Usage
 Explain how to use the component, which may include best practices and frequently asked questions. Use static images to support your content and GIFs when explaining interactive elements. 
@@ -115,7 +118,7 @@ Order applicable content by Color, Typography, Layer, then Structure. Structure 
 
 **Spec'ing guidelines** 
 
-All style image specs are set in [IBM Plex Mono](https://github.com/IBM/type/blob/master/LICENSE.md). Numerical measurements include both pixels and rems and follow the naming convention `#px/#rem` (please note the lack of spaces between the forward slash). We recommend using this [site](http://pxtoem.com/) for converting pixels to rems. The sizing `##px/##rem` only needs to be included on one spec measurement per image. Measurements are presented horizontally for readability and never flipped vertically to fit smaller spaces. Specs can be broken up into two lines if necessary.
+All style image specs are set in [IBM Plex Mono](https://github.com/IBM/type/blob/master/LICENSE.md). Numerical measurements include both pixels and rems and follow the naming convention `#px/#rem` (please note the lack of spaces between the forward slash). We recommend using this [site](http://pxtoem.com/) for converting pixels to rems. The increment unit `##px/##rem` only needs to for one measurement per image; the remaining measurements can simply read `##/##`. Measurements are presented horizontally for readability and never flipped vertically to fit smaller spaces. Specs can be broken up into two lines if necessary.
 
 Keep as many spec lines and measurements outside the component as possible for easy readability. 
 
