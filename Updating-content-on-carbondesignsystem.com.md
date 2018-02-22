@@ -1,6 +1,6 @@
 **Forks, branches, pull requests, merge conflicts..** These are all words that can make any developer go:
 
-![help](https://media.giphy.com/media/LKTTAzGboJGzC/giphy.gif?response_id=59246475c297410b87fcfe01)
+![help](https://media.giphy.com/media/l3q2Ph0I1osaagoQE/giphy.gif)
 
 So don't feel bad about feeling a bit overwhelmed! Hopefully these instructions will make this process a bit smoother for everyone. Let's dive in!
 
