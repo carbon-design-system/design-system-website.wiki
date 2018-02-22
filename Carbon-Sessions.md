@@ -1,4 +1,4 @@
-**Schedule your Carbon Session here**: https://calendly.com/carbondesignsystem
+📅**Schedule your Carbon Session here**: https://calendly.com/carbondesignsystem
 
 ### Introduction:
 Carbon Sessions is a chance for anyone using the Carbon Design System to ask questions and get feedback. General design and code inquiries are welcome, although due to time constraints we cannot accommodate code critiques or bug fixes. For those type of questions, please open a Github issue or ask in our Slack channels (listed below).
