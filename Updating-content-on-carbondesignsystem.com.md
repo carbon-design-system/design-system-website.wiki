@@ -64,7 +64,7 @@ This will bring you to your personal fork of the repo.
 3. Go to the URL `http://localhost:3000` in your browser to see the website. To stop the server in the terminal, you can press `CTRL + C`.
 4. You will also need to set the remote URL for your local repo, so GitHub knows that you want to connect to the original website repo. In your terminal type the following:
 
-`git remote set-url upstream git@github.ibm.com:Bluemix/design-system-website.git`
+`git remote set-url upstream git@github.com:carbon-design-system/design-system-website.git`
 
 ## Step 3: Creating and working from a branch
 
@@ -113,7 +113,7 @@ Keep the branch names short and sweet, and with no spaces.
 
 ![Terminal example 4](https://media.github.ibm.com/user/2212/files/7ef46cf0-3fa7-11e7-9b88-bc9b0b290961)
 
-6. Go to the [Design system website repo](https://github.ibm.com/Bluemix/design-system-website), and you should see your branch pop up on the front page.
+6. Go to the [Design system website repo](https://github.com/carbon-design-system/design-system-website), and you should see your branch pop up on the front page.
 
 ![Branch example](https://media.github.ibm.com/user/2212/files/c113d87c-3fa8-11e7-9f5c-051070e719bf)
 
