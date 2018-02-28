@@ -183,7 +183,7 @@ export default NameOfCustomComponent;
 
 3. Import the component in `Page.js`, and add it to the `addCustomComponent` method.
 
-```
+```javascript
 // Page.js
 
 import NameOfCustomComponent from '../../custom/NameOfCustomComponent';
@@ -202,6 +202,7 @@ addCustomComponent = () => {
  } else if (comp === 'Video') {
    const videoProp = component.dataset.props;
    ReactDOM.render(<NewComponent videoLink={videoProp} />, component);
+ // Your code begins here
  } else if (comp === 'NameOfCustomComponent') {
    const props = component.dataset.props.split(',');
    ReactDOM.render(
