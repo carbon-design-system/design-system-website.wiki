@@ -5,9 +5,8 @@
 Before getting started, make sure you have [a local version of the website](https://github.com/carbon-design-system/design-system-website/wiki/Updating-content-on-carbondesignsystem.com#step-1-get-a-local-version-of-the-github-repo-on-your-computer) and that you are working from a fork and a branch.
 
 ## **Table of contents:**
-* **[Step 1: Get a local version of the GitHub repo on your computer](#step-1-get-a-local-version-of-the-github-repo-on-your-computer)**
-  * [Deleting a repo](#deleting-a-repo)
-  * [Forking and cloning a repo](#forking-and-cloning-a-repo)
+* **[Overall structure](#overall-structure)**
+  * [The build folder](#the-build-folder)
 
 ## Overall structure
 
