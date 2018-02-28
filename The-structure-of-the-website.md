@@ -88,7 +88,7 @@ manifest.yml
 
 The `build` folder is auto-generated when running the commands `npm run build-external` or `npm run build-internal`. We run these commands before deploying the website to IBM Cloud both for our public site (http://www.carbondesignsystem.com) and our internal site (http://design-system.stage1.mybluemix.net/). It is used by `express` in the root `index.js` file to serve our static files such as images, CSS files, and JavaScript files. The CSS and JavaScript files are generated using `webpack` while the HTML is being generated from the `index.hbs` file in the `public` folder.
 
-```
+```javascript
 app.use(express.static('./build'));
 
 app.get('/*', (req, res) => {
@@ -141,19 +141,19 @@ The custom components are React components that we build into the markdown files
 
 1. Find the content markdown file for the page you want to add the custom component. For example, if you want to add a custom component to the Motion page, open the `motion.md` file in the `content` folder. Find the place in the markdown file where you want the custom component to be inserted. Then add the following line:
 
-```
+```html
 <div data-insert-component="NameOfCustomComponent"></div>
 ```
 
 If you need to add any props to your custom component, then you can add it using the data-attribute `data-props` and pass them in the order you are going to accept them in your custom component.
 
-```
+```html
 <div data-insert-component="NameOfCustomComponent" data-props="prop1,prop2,prop3"></div>
 ```
 
 2. Create the React component in the `custom` folder. Example:
 
-```
+```javascript
 import React, { Component } from 'react';
 import PropTypes from 'prop-types';
 
