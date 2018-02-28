@@ -84,7 +84,7 @@ index.js
 manifest.yml
 ```
 
-### The `build` folder
+## The `build` folder
 
 The `build` folder is auto-generated when running the commands `npm run build-external` or `npm run build-internal`. We run these commands before deploying the website to IBM Cloud both for our public site (http://www.carbondesignsystem.com) and our internal site (http://design-system.stage1.mybluemix.net/). It is used by `express` in the root `index.js` file to serve our static files such as images, CSS files, and JavaScript files. The CSS and JavaScript files are generated using `webpack` while the HTML is being generated from the `index.hbs` file in the `public` folder.
 
@@ -98,7 +98,7 @@ app.get('/*', (req, res) => {
 ```
 
 
-### The `config` folder
+## The `config` folder
 
 The `config` folder includes the files needed for the `webpack` configuration and the files are all based directly off of the files used in [create-react-app](https://github.com/facebook/create-react-app).
 
@@ -112,7 +112,7 @@ It takes care of parsing our React application and making sure a static website 
 The biggest difference between the dev config and the prod config is that the prod config includes parts for uglifying our HTML and JS.
 
 
-### The `scripts` folder
+## The `scripts` folder
 
 The `scripts` folder includes some of the scripts we use on the website to automate certain tasks and to generate content.
 
@@ -125,18 +125,18 @@ The `frontmatter.js` file is a script file that goes through the `code.md` file 
 The `start.js` file is used to start the server after the website is built and is run by running the command `npm run start`. This is useful for doublechecking that the website is running as expected before deploying to IBM Cloud.
 
 
-### The `src` folder
+## The `src` folder
 
 The `src` folder is where most of the work on the website is done.
 
-### The `src/app` folder
+## The `app` folder
 
 The `app` folder is the main folder for all of the React components used on the website. The `components` folder contains the components needed to built pages on the website. They are divided into 2 categories - `custom` and `internal`. 
 
-#### Internal components
+### Internal components
 The internal components are used to create important parts of the website such as the page header, the page footer, the page itself, etc. 
 
-#### Custom components
+### Custom components
 The custom components are React components that we build into the markdown files in order to show more complex content on some of the pages without adding too much markup to the content files (which are all markdown files). To create a custom component you can do the following:
 
 1. Find the content markdown file for the page you want to add the custom component. For example, if you want to add a custom component to the Motion page, open the `motion.md` file in the `content` folder. Find the place in the markdown file where you want the custom component to be inserted. Then add the following line:
