@@ -22,5 +22,6 @@ Once Carbon has made the final approval, the contributor needs to submit their c
 
 Please make sure to include the initial issue number and link in both PRs.
 
-### 4. The Carbon team will review the PRs and merge them when they have been reviewed by both a developer and a designer. 
+### 4. The Carbon team will review the PRs
+A Carbon developer and a designer will review the contributor's PRs. If any changes need to be made they will comment on the PR, if its ready to go they will approve the PR and merge it.  
  
