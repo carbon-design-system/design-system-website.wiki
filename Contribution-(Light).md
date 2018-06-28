@@ -1,4 +1,4 @@
-Thank you for contributing to Carbon! Below are the steps for our Light Contribution modal and what to expect through out the process. 
+Thank you for contributing to Carbon! Below are the steps for our Light Contribution modal, from creation to PR.
 
 
 ### 1. Contributor opens an issue purposing a small design tweak (i.e. a border color change).
