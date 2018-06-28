@@ -18,7 +18,7 @@ We will decide if the change is necessary and benefits our larger user base. If 
 
 ### 3. Once the final step of approval has been given, the contributor needs to make two PRs. 
 
-The first PR needs to be made to [carbon-components](https://github.com/carbon-design-system/carbon-components) repo to change the actual component itself. The second PR needs to be made [design-system-website](https://github.com/carbon-design-system/design-system-website) repo, changing the Carbon documentation to reflect the update. If you do not know how to make a PR, view out [instructions](https://github.com/carbon-design-system/design-system-website/wiki/Creating-a-PR). 
+The first PR needs to be made to [carbon-components](https://github.com/carbon-design-system/carbon-components) repo to change the actual component itself. The second PR needs to be made [design-system-website](https://github.com/carbon-design-system/design-system-website) repo, changing the Carbon documentation to reflect the update. If you do not know how to make a PR, view our [instructions](https://github.com/carbon-design-system/design-system-website/wiki/Creating-a-PR). 
 
 Please make sure to include the initial issue number in both PRs.
 
