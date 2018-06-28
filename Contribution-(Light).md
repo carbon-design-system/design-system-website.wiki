@@ -3,7 +3,7 @@ Thank you for contributing to Carbon! Below are the steps for our Light Contribu
 
 ### 1. Contributor opens an issue purposing a small design tweak (i.e. a border color change).
 
-The comment should follow the issue template and include the following:
+The issue comment should follow the issue template and include the following:
 
 - Name of component that contributor wants to change
 - Explanation of why the contributor wants the change, thinks its necessary
