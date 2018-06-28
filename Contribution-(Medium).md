@@ -1,4 +1,4 @@
-Thank you for taking the time to contribute back to Carbon! Below are instructions for the icon approval process, from creation to PR.
+Thank you for taking the time to contribute back to Carbon! Below are steps for our Medium Contribution for the icon approval process, from creation to PR.
 
 
 ### 1. Icon creation
