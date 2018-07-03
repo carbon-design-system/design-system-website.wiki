@@ -2,7 +2,7 @@ Thank you for taking the time to contribute back to Carbon! Below are steps for 
 
 
 ### 1. Icon creation
-Use the [Icon Creation Template]() to create the icon(s) you would like to contribute back. Inside the folder you will find a readME with the instructions below as well as a sketch file with guidelines covering Carbon icon style, file handling, exporting, and drawing tips.
+Use the [Icon Creation Template](https://ibm.box.com/v/medium-contribution) to create the icon(s) you would like to contribute back. Inside the folder you will find a readME with the instructions below as well as a sketch file with guidelines covering Carbon icon style, file handling, exporting, and drawing tips.
 
 ### 2. Contributor opens an issue purposing the new icon.
 
