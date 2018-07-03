@@ -22,19 +22,19 @@ A carbon team member will label the issue as `contribution`.
 
 A carbon designer will review your icon issue. They may ask you to make changes to fit our style guidelines or fix pixel grid alignment issues. They also reserve the right to not accept the icon if they feel it does not fit a universal need.
 
-### 3. Icon Clean-up
+### 4. Icon Clean-up
 Once the icon has been given the final approval by a Carbon designer, use [SVGOMG](https://jakearchibald.github.io/svgomg/) to clean-up your SVG file. This strips away unnecessary code that Sketch exports with the icon. Upload your icon(s) one at a time to the site and leave the default items checked before downloading the updated SVG file.
 
-### 4. Submission
+### 5. Submission
 Zip the entire Icon Contribution template and save it to Box (or your preferred cloud storage). Again add a link to the zipped folder to the original GitHub issue. 
 
-### 5. Create a PR.
+### 6. Create a PR.
 
 Make a PR to add the new icon in the [carbon-icons](https://github.com/carbon-design-system/carbon-icons) repo.
 If you do not know how to make a PR, view our [instructions](https://github.com/carbon-design-system/design-system-website/wiki/Creating-a-PR). 
 
 Please make sure to include the initial issue number and link in the PR.
 
-### 6. The Carbon team will review the PR
+### 7. The Carbon team will review the PR
 A Carbon developer and a designer will review the contributor's PRs. If any changes need to be made they will comment on the PR, if its ready to go they will approve the PR and merge it.  
  
