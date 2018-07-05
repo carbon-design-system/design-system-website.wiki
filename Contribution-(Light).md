@@ -1,11 +1,11 @@
-Thank you for contributing to Carbon! Below are the steps for our Light Contribution modal, from creation to PR.
+Thank you for contributing to Carbon! Below are the steps for our Light Contribution model, from creation to PR.
 
 
-### 1. Contributor opens an issue purposing a small design tweak (i.e. a border color change).
+### 1. Contributor opens an issue proposing a small design tweak (i.e. a border color change).
 
 The issue comment should include the following:
 
-- Name of component that contributor wants to change
+- Name of the component that contributor wants to change
 - Explanation of why the contributor wants the change and thinks its necessary
 - The research supporting the purposed change
 - Screen shots of the proposed design
