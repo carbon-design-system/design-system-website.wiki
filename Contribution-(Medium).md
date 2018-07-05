@@ -6,7 +6,7 @@ Use the [Icon Creation Template](https://ibm.box.com/v/medium-contribution) to c
 
 ### 2. Contributor opens an issue purposing the new icon.
 
-Create an issue in the [carbon-icons](https://github.com/carbon-design-system/carbon-icons) repo. The following must be included in the issue in order to be reviewed by Carbon:
+Create an issue in the [carbon-contribution](https://github.com/carbon-design-system/carbon-contribution) repo. The following must be included in the issue in order to be reviewed by Carbon:
 
 Issue title should be formatted as `Contribution: icon name`. 
 
@@ -15,8 +15,6 @@ In the description area include:
 - Icon name and what it is being used for
 - Box (or other cloud) link to your completed Icon Contribution Template sketch file. Please make sure the permissions are set so anyone can view and download the icon
 - Close-up screen shot of the icon with the pixel grid turned on
-
-A carbon team member will label the issue as `contribution`.
 
 ### 3. Carbon Review
 
