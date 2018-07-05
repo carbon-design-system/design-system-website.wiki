@@ -3,6 +3,8 @@ Thank you for contributing to Carbon! Below are the steps for our Light Contribu
 
 ### 1. Contributor opens an issue proposing a small design tweak (i.e. a border color change).
 
+Create an issue in the [carbon-contribution](https://github.com/carbon-design-system/carbon-contribution) repo. The following must be included in the issue in order to be reviewed by Carbon:
+
 The issue comment should include the following:
 
 - Name of the component that the contributor wants to change
