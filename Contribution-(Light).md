@@ -5,10 +5,10 @@ Thank you for contributing to Carbon! Below are the steps for our Light Contribu
 
 The issue comment should include the following:
 
-- Name of the component that contributor wants to change
-- Explanation of why the contributor wants the change and thinks its necessary
-- The research supporting the purposed change
-- Screen shots of the proposed design
+- Name of the component that the contributor wants to change
+- Explanation of why the contributor wants the change and thinks it's necessary
+- The research supporting the proposed change
+- Screenshots of the proposed design
 
 A Carbon team member will label the issue as `contributing`.
 
