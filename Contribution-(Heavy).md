@@ -2,7 +2,7 @@ Thank you for contributing to Carbon! Below are the steps for our Heavy Contribu
 
 ### 1. Open an issue proposing the new component
 
-Create an issue in the [carbon-components](https://github.com/carbon-design-system/carbon-components) repo. The following must be included in the issue in order to be reviewed by Carbon:
+Create an issue in the [carbon-contribution](https://github.com/carbon-design-system/carbon-contribution) repo. The following must be included in the issue in order to be reviewed by Carbon:
 
 Issue title should be formatted as `Contribution: New component name`.
 
@@ -13,8 +13,6 @@ The issue description should include the following:
 * Screen shot(s) of the proposed design and states
 * Cloud link to the sketch file and/or PR of the coded component
 * Names of the contributing designer(s) & developer(s) working on this contribution (GitHub handles are best)
-
-A Carbon team member will label the issue as `contributing`.
 
 ### 2. Carbon will reach out to set up a meeting with all contributors
 
