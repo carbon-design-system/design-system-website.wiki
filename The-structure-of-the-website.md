@@ -4,10 +4,6 @@
 
 Before getting started, make sure you have [a local version of the website](https://github.com/carbon-design-system/design-system-website/wiki/Updating-content-on-carbondesignsystem.com#step-1-get-a-local-version-of-the-github-repo-on-your-computer) and that you are working from a fork and a branch.
 
-## **Table of contents:**
-* **[Overall structure](#overall-structure)**
-  * [The build folder](#the-build-folder)
-
 ## Overall structure
 
 The main structure of the website is the following:
