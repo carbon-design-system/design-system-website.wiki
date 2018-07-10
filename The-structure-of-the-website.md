@@ -214,6 +214,13 @@ addCustomComponent = () => {
 }
 ```
 
+If the custom component needs any CSS, then you have to also import this file in `src/app/scss/main.scss`.
+
+## Internal vs External content
+
+Some of the content on the website is only available on our internal staging website. We're using environment variables to differentiate between internal and external. This is used in the `SideNav` component (line 123-128) to make sure that the internal pages are not rendered on the external site's side nav. It is also used on the pages that are internal. Right now this is only the `YourProductOnIBMCloud.js` component.
+
+To view the internal website while developing, run `ENV=internal npm run dev`.
 
 
 
