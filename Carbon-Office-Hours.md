@@ -4,7 +4,7 @@
 Carbon Office Hours is a chance for anyone using the Carbon Design System to ask questions or get feedback. General design and code inquiries are welcome, although due to time constraints we cannot accommodate code critiques or bug fixes. For those type of questions, please open a Github issue, submit a PR, or ask in one of our Slack channels listed below.
 
 ### Logistics: 
-- Every Wednesday, alternating morning (10:00am-10:30am CT) and afternoon sessions (3:00pm-3:30pm CT)
+- Every Wednesday, alternating morning (9:00am-9:30am CT) and afternoon sessions (3:00pm-3:30pm CT)
 - Be prepared to state your name, team, and a brief summary of your question or issue. Please be prepared to share your screen if necessary. 
 
 ### Slack channels (internal only):
