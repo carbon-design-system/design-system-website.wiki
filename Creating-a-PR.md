@@ -1,4 +1,4 @@
-1. Go the repo you want to contribute to. Fork the repo to make you own copy of it. 
+1. Go the repo you want to contribute to. Fork the repo to make your own copy of it. 
 
 ![forking](https://media.github.ibm.com/user/10073/files/50c04872-7949-11e8-96a8-1335245421e3)
 
