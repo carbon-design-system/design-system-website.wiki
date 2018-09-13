@@ -34,6 +34,16 @@ To install `nvm`, you can follow their [install instructions](https://github.com
 curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.33.11/install.sh | bash
 ```
 
+export NVM_DIR="$HOME/.nvm"
+[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
+
+=> Close and reopen your terminal to start using nvm or run the following to use it now:
+
+export NVM_DIR="$HOME/.nvm"
+[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
+
+touch ~/.bash_profile
+
 This command will install `nvm` for you, allowing you to run `nvm` commands directly from your terminal. You can install Node.js versions by running the command:
 
 ```bash
