@@ -8,8 +8,8 @@ So don't feel bad about feeling a bit overwhelmed! Hopefully these instructions 
 
 ## **Table of contents:**
 * **[Step 0: Setup your machine](#step-0-setup-your-machine)**
-  * [[Optional] Install Homebrew](#optional-homebrew)
-  * [[Optional] Install Yarn](#optional-yarn)
+  * [[Optional] Install Homebrew](#optional-install-homebrew)
+  * [[Optional] Install Yarn](#optional-install-yarn)
 * **[Step 1: Get a local version of the GitHub repo on your computer](#step-1-get-a-local-version-of-the-github-repo-on-your-computer)**
   * [Deleting a repo](#deleting-a-repo)
   * [Forking and cloning a repo](#forking-and-cloning-a-repo)
@@ -50,7 +50,7 @@ nvm alias default v8
 
 Now, each time you open the terminal you should be able to run the command `node -v` and see an output that `v8.x.y`. In addition to installing Node.js and the `node` command, this work will also install the `npm` tool for you to use in the terminal.
 
-### [Optional] Homebrew
+### [Optional] Install Homebrew
 
 [Homebrew](https://brew.sh/) is a tool used for installing software on MacOS machines. Installing this on your machine is completely optional, but it can make it easier to install other tools that might be relevant while working on our projects. To install Homebrew, you can run the following command in your terminal:
 
