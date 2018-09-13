@@ -7,6 +7,9 @@ So don't feel bad about feeling a bit overwhelmed! Hopefully these instructions 
 ![go time](https://media.giphy.com/media/yaR8Dux1s0fAI/giphy.gif?response_id=5924651c8251e39f11e838c1)
 
 ## **Table of contents:**
+* **[Step 0: Setup your machine](#step-0-setup-your-machine)**
+  * [[Optional] Install Homebrew](#optional-homebrew)
+  * [[Optional] Install Yarn](#optional-yarn)
 * **[Step 1: Get a local version of the GitHub repo on your computer](#step-1-get-a-local-version-of-the-github-repo-on-your-computer)**
   * [Deleting a repo](#deleting-a-repo)
   * [Forking and cloning a repo](#forking-and-cloning-a-repo)
@@ -20,6 +23,50 @@ So don't feel bad about feeling a bit overwhelmed! Hopefully these instructions 
   * [Dealing with merge conflicts](#dealing-with-merge-conflicts)
 * **[Step 7: Making more changes](#step-7-making-more-changes)**
 * **[Terminal cheatsheet](#terminal-cheatsheet)**
+
+## Step 0: Setup your machine
+
+Before getting started, you will need to install some of the tools we use to build the website. These tools also can be used to contribute to some of our other projects, as well! To start off, you'll want to install a version of Node.js and `npm`. These are the two powerhouse tools that drive most of the work we do in JavaScript. While you can install Node.js directly from [their website](https://nodejs.org/en/), we recommend using a tool called [`nvm`](https://github.com/creationix/nvm#install-script). Node.js can change versions multiple times in a year, and this tool helps to easily update to the latest version.
+
+To install `nvm`, you can follow their [install instructions](https://github.com/creationix/nvm#install-script). If this is your first time working in the terminal, all you will need to do is open up your terminal of choice (either Terminal.app or iTerm) and run the following command next to the prompt:
+
+```bash
+curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.33.11/install.sh | bash
+```
+
+This command will install `nvm` for you, allowing you to run `nvm` commands directly from your terminal. You can install Node.js versions by running the command:
+
+```bash
+# Replace X with the version you want to install
+nvm install vX
+```
+
+By default, you'll want to install Node.js v8.x and alias that to your default Node.js version by running the following in your terminal:
+
+```bash
+nvm install v8
+nvm alias default v8
+```
+
+Now, each time you open the terminal you should be able to run the command `node -v` and see an output that `v8.x.y`. In addition to installing Node.js and the `node` command, this work will also install the `npm` tool for you to use in the terminal.
+
+### [Optional] Homebrew
+
+[Homebrew](https://brew.sh/) is a tool used for installing software on MacOS machines. Installing this on your machine is completely optional, but it can make it easier to install other tools that might be relevant while working on our projects. To install Homebrew, you can run the following command in your terminal:
+
+```bash
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
+
+### [Optional] Install Yarn
+
+[Yarn](https://yarnpkg.com/en/) is an alternative to the `npm` we use for the website. Installing this is completely optional, but it can help when contributing to other projects that we develop. You can install Yarn by using Homebrew, or by following their install instructions [here](https://yarnpkg.com/en/docs/install#alternatives-stable). 
+
+If you're using homebrew, you can install Yarn by running:
+
+```bash
+brew install yarn --without-node
+```
 
 ## Step 1: Get a local version of the GitHub repo on your computer
 
