@@ -38,7 +38,7 @@ If you already have the repo forked, but you suspect that it is very out of date
 
 ## Forking and cloning a repo
 
-1. Go to the [repo page](https://github.ibm.com/Bluemix/design-system-website)
+1. Go to the [repo page](https://github.com/IBM/design-system-website)
 2. Click **Fork** to fork the repo to your GitHub account.
 
 ![Fork button](https://media.github.ibm.com/user/2212/files/4b7b18c4-3fa2-11e7-8336-ea9ccb66cde4)
