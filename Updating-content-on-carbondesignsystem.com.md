@@ -34,29 +34,34 @@ To install `nvm`, you can follow their [install instructions](https://github.com
 curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.33.11/install.sh | bash
 ```
 
-export NVM_DIR="$HOME/.nvm"
-[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
+This command will install `nvm` for you, allowing you to run `nvm` commands directly from your terminal. When this command completes, you should see a message that looks like the following:
 
+```bash
 => Close and reopen your terminal to start using nvm or run the following to use it now:
 
 export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
-
-touch ~/.bash_profile
-
-This command will install `nvm` for you, allowing you to run `nvm` commands directly from your terminal. You can install Node.js versions by running the command:
-
-```bash
-# Replace X with the version you want to install
-nvm install vX
 ```
 
-By default, you'll want to install Node.js v8.x and alias that to your default Node.js version by running the following in your terminal:
+After you see this, you will need to run:
+
+```bash
+echo 'export NVM_DIR="$HOME/.nvm"
+[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm' > ~/.bash_profile
+```
+
+When this is complete, you should open a new tab in your terminal and close the one that you were using to enter in the commands above.
+
+_Tip: to open a new tab, you can use `CMD`+`T`_
+
+In this new tab, you should be able to run the following command from `nvm`:
 
 ```bash
 nvm install v8
 nvm alias default v8
 ```
+
+This will install Node.js v8.x and alias is as your default Node.js version.
 
 Now, each time you open the terminal you should be able to run the command `node -v` and see an output that `v8.x.y`. In addition to installing Node.js and the `node` command, this work will also install the `npm` tool for you to use in the terminal.
 
