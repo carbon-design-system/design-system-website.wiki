@@ -1,11 +1,11 @@
 Full steps to get everything set up to run the site locally can be found here: https://github.com/IBM/design-system-website/wiki/Updating-content-on-carbondesignsystem.com
 
-This is just the workflow once things are setup to let you update and view content changes locally. 
+This is just the workflow once things are set up to let you update and view content changes locally with optional instructions if you need to work from a branch other than master as the base.
 
 ## View site locally
 * Open up VSCode
 * Open up the website project
-* Switch to `a11y-updates` branch (if needed)
+* **[OPTIONAL]** Switch to `a11y-updates` branch 
 
 ￼￼![image](https://user-images.githubusercontent.com/2753488/45694469-f2b58800-bb24-11e8-920d-9415b791b5b4.png)
 
