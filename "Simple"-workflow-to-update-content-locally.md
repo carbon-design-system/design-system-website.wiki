@@ -9,21 +9,28 @@ This is just the workflow once things are setup to let you update and view conte
 ￼￼![image](https://user-images.githubusercontent.com/2753488/45694469-f2b58800-bb24-11e8-920d-9415b791b5b4.png)
 * Open terminal
 * Run `yarn dev` 
+
 ￼![image](https://user-images.githubusercontent.com/2753488/45694495-fba65980-bb24-11e8-8edf-a0e045d4c3bb.png)
+
 * Open localhost:3000 to view website in browser
 
 ## Make site updates locally
 * Open VSCode
 * Create new branch and name something that makes sense :)
+
 ￼![image](https://user-images.githubusercontent.com/2753488/45694504-fea14a00-bb24-11e8-8222-c44d03c00f43.png)
+
 * Make changes in content folder
 * Reload browser to see changes
 
 ## Commit Changes
 Click on GitHub icon on side nav
 Add comments and click checkmark
+
 ￼![image](https://user-images.githubusercontent.com/2753488/45694510-0234d100-bb25-11e8-9d94-4ab43a827a2e.png)
+
 Click “Yes”
+
 ￼![image](https://user-images.githubusercontent.com/2753488/45694513-052fc180-bb25-11e8-951e-627dbf796038.png)
 
 ## Push Changes
@@ -36,7 +43,9 @@ Run `git push` from terminal The first time you do this is will give you and e
 * Click “Compare across forks”
 * Leave base fork default, and set the branch if needed 
 * Choose your fork to compare from and the new branch you created
+
 ![image](https://user-images.githubusercontent.com/2753488/45694526-0b25a280-bb25-11e8-8080-f07de4842673.png)
+
 * Add any comments you want describing the PR
 * Click green “Create Pull Request” button
 
