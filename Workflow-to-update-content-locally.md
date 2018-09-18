@@ -8,6 +8,11 @@
 ￼￼![image](https://user-images.githubusercontent.com/2753488/45694469-f2b58800-bb24-11e8-920d-9415b791b5b4.png)
 
 * Open terminal
+
+
+![screen shot 2018-09-18 at 9 53 05 am](https://user-images.githubusercontent.com/2753488/45696226-bb48da80-bb28-11e8-886e-7b76d4f83958.png)
+
+
 * Run `yarn dev` 
 
 ￼![image](https://user-images.githubusercontent.com/2753488/45694495-fba65980-bb24-11e8-8edf-a0e045d4c3bb.png)
