@@ -6,7 +6,9 @@ This is just the workflow once things are setup to let you update and view conte
 * Open up VSCode
 * Open up the website project
 * Switch to `a11y-updates` branch (if needed)
+
 ￼￼![image](https://user-images.githubusercontent.com/2753488/45694469-f2b58800-bb24-11e8-920d-9415b791b5b4.png)
+
 * Open terminal
 * Run `yarn dev` 
 
