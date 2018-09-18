@@ -1,6 +1,4 @@
-Full steps to get everything set up to run the site locally can be found here: https://github.com/IBM/design-system-website/wiki/Updating-content-on-carbondesignsystem.com
-
-This is just the workflow once things are set up to let you update and view content changes locally with optional instructions if you need to work from a branch other than master as the base.
+**Note:** Full steps to fork the repo and install what you need to run the site locally can be found here: https://github.com/IBM/design-system-website/wiki/Updating-content-on-carbondesignsystem.com
 
 ## View site locally
 * Open up VSCode
